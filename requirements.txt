@@ -1,0 +1,15 @@
+Flask==3.0.3
+flask-cors==4.0.1
+Werkzeug==3.0.3
+gunicorn==22.0.0
+# Assuming standard ML and Video dependencies based on the pipeline:
+opencv-python~=4.13.0.92
+ultralytics~=8.4.14
+numpy~=2.4.2
+# For engine.py / render_video (common)
+moviepy~=2.2.1
+ffmpeg-python~=0.2.0
+
+tensorflow~=2.20.0
+librosa~=0.11.0
+mediapipe~=0.10.32
